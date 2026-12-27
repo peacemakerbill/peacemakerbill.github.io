@@ -92,6 +92,33 @@
     });
   }
 
+  // Download buttons switch on from assets/downloads.json, which the release script writes.
+  if ($('.gets')) {
+    var ua = navigator.userAgent;
+    var os = /Android/.test(ua) ? 'android' : /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1) ? 'ios'
+      : /Windows/.test(ua) ? 'windows' : /Macintosh/.test(ua) ? 'macos' : /Linux/.test(ua) ? 'linux' : 'web';
+    var mine = $('.get[data-os="' + os + '"]');
+    if (mine) mine.classList.add('mine');
+    fetch('assets/downloads.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (data) {
+      var files = data.files || {};
+      if (!Object.keys(files).length) return;
+      $('#release').textContent = 'Version ' + data.version + ', published ' + data.published + (data.preview ? '. Preview: needs the SorrelBet server on the same computer.' : '.');
+      Object.keys(files).forEach(function (key) {
+        var card = $('.get[data-os="' + key + '"]'), file = files[key];
+        if (!card || !/^(app\/|https:\/\/github\.com\/peacemakerbill\/)/.test(file.url)) return;
+        var link = $('.dl', card);
+        link.href = file.url;
+        link.removeAttribute('aria-disabled');
+        link.textContent = key === 'web' ? 'Open the web app' : 'Download';
+        if (file.size) {
+          var meta = $('.meta', card);
+          meta.textContent = (file.size / 1048576).toFixed(1) + ' MB, SHA-256 ' + file.sha256.slice(0, 12);
+          meta.title = file.sha256;
+        }
+      });
+    }).catch(function () {});
+  }
+
   all('.count').forEach(function (el) {
     var to = +el.dataset.to, start = null;
     if (still) return;
