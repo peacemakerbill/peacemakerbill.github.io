@@ -28,13 +28,24 @@ Then open http://localhost:8000.
 
 | Path | Holds |
 |---|---|
-| `index.html` | Home page |
-| `download.html` | Apps for every platform |
-| `help.html` | Questions and answers |
-| `assets/css/site.css` | All styling |
-| `assets/js/site.js` | Animation, demonstration, download buttons |
-| `assets/fonts/` | Fonts and their licences |
-| `assets/img/` | Logo, icons and payment logos |
+| `index.html` | Home |
+| `how.html` | How it works |
+| `features.html` | Features |
+| `payments.html` | Wallet and payments |
+| `projects.html` | Projects |
+| `debt.html` | Debt relief |
+| `supporters.html` | Supporters |
+| `security.html` | Safety centre |
+| `planner.html` | Campaign planner |
+| `help.html` | Help centre |
+| `roadmap.html` | Roadmap |
+| `download.html` | Downloads |
+| `privacy.html` | Website privacy |
+| `assets/css/site.css` | All styling, light and dark |
+| `assets/js/site.js` | Menus, search, planner, demonstration and animation |
+| `assets/js/search-index.js` | What the site search looks through |
+| `assets/js/downloads.js` | App download links |
+| `assets/fonts/`, `assets/img/` | Fonts with licences, logo and payment logos |
 
 ## Publishing
 
