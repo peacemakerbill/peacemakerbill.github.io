@@ -12,7 +12,7 @@
 <meta property="og:image" content="https://peacemakerbill.github.io/sorrelbet/assets/img/share.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/site.css?v=15">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -24,12 +24,13 @@
 </header>
 <main id="main">
 
-<section class="page-top"><div class="wrap"><header class="head reveal"><p class="kicker">Odds explained</p><h2>Read the price before you pick</h2><p class="lead">Decimal odds tell you what a winning stake returns. The numbers here are examples.</p></header><div class="pitchwrap reveal"><svg class="pitch" viewBox="0 0 820 460" role="img" aria-label="A football moves across a pitch into the goal, above example odds for home, draw and away"><rect class="turf" x="10" y="10" width="800" height="360" rx="22"/><path class="chalk" d="M40 40H780V340H40zM410 40V340M40 110H150V270H40M780 110H670V270H780M40 155H80V225H40M780 155H740V225H780"/><circle class="chalk" cx="410" cy="190" r="62"/><path class="pass" d="M130 260Q250 90 370 170T590 250Q680 270 762 190"/><g class="ball"><circle r="13"/><path d="M0-6l6 4-2 7h-8l-2-7z"/><animateMotion dur="5s" repeatCount="indefinite" path="M130 260Q250 90 370 170T590 250Q680 270 762 190"/></g><g class="price" transform="translate(90 392)"><rect width="200" height="56" rx="14"/><text class="l" x="20" y="35">Home</text><text class="o" x="180" y="37">2.10</text></g><g class="price" transform="translate(310 392)"><rect width="200" height="56" rx="14"/><text class="l" x="20" y="35">Draw</text><text class="o" x="180" y="37">3.30</text></g><g class="price" transform="translate(530 392)"><rect width="200" height="56" rx="14"/><text class="l" x="20" y="35">Away</text><text class="o" x="180" y="37">3.40</text></g></svg></div></div></section>
-<section class="alt"><div class="wrap"><header class="head reveal"><p class="kicker">Three things to know</p><h2>The arithmetic</h2></header><div class="grid">
-  <article class="card reveal"><h3>Return</h3><p class="big">100 &times; 2.50 = 250</p><p>A KES 100 stake at 2.50 returns KES 250 if it wins, including your 100. Any tax comes out of this.</p></article>
-  <article class="card reveal"><h3>Implied chance</h3><p class="big">1 &divide; 2.50 = 40%</p><p>The chance the price suggests. It includes the bookmaker&#39;s margin, so it is not a true forecast.</p></article>
-  <article class="card reveal"><h3>Multiple bets</h3><p class="big">2.00 &times; 1.50 &times; 1.80 = 5.40</p><p>Odds multiply, and every pick must win. More picks means a bigger price and a smaller chance.</p></article>
+<section class="page-top"><div class="wrap od-hero"><div><header class="head reveal"><p class="kicker">Odds explained</p><h2>Read the price before you pick</h2><p class="lead">Pick a result, change the stake and see what a winning bet would return. Nothing is placed and no money moves.</p></header></div><div class="od-ticket reveal"><svg class="od-field" viewBox="0 0 400 130" aria-hidden="true"><path class="od-lines" d="M12 12H388V118H12zM200 12V118M12 40H58V90H12M388 40H342V90H388"/><circle class="od-lines" cx="200" cy="65" r="26"/><path class="od-route" d="M46 92Q120 8 200 66T374 62"/><circle class="od-ball" r="8"><animateMotion dur="4.5s" repeatCount="indefinite" path="M46 92Q120 8 200 66T374 62"/></circle></svg><p class="od-match"><strong>Harbour City v Red Valley</strong><em>Example match</em></p><div class="od-picks" role="group" aria-label="Pick a result"><button type="button" class="od-pick" aria-pressed="true" data-odds="2.10" data-name="Harbour City"><span>Home</span><b>2.10</b></button><button type="button" class="od-pick" aria-pressed="false" data-odds="3.30" data-name="Draw"><span>Draw</span><b>3.30</b></button><button type="button" class="od-pick" aria-pressed="false" data-odds="3.40" data-name="Red Valley"><span>Away</span><b>3.40</b></button></div><label class="od-stake" for="od-stake">Stake in KES<input id="od-stake" type="number" min="10" max="100000" step="10" value="100" inputmode="numeric"></label><div class="od-quick"><button type="button" data-stake="50">50</button><button type="button" data-stake="100">100</button><button type="button" data-stake="500">500</button><button type="button" data-stake="1000">1000</button></div><dl class="od-sum" aria-live="polite"><div class="od-main"><dt>Returns if <span id="od-name">Harbour City</span> wins</dt><dd id="od-return">KES 210.00</dd></div><div><dt>Profit</dt><dd id="od-profit">KES 110.00</dd></div><div><dt>Implied chance</dt><dd id="od-chance">47.6%</dd></div></dl><div class="od-bar"><i id="od-fill" style="width:47.6%"></i></div></div></div></section>
+<section class="alt"><div class="wrap"><header class="head reveal"><p class="kicker">The arithmetic</p><h2>Three sums worth knowing</h2></header><div class="grid">
+  <article class="card reveal"><h3>Return</h3><p class="od-eq">stake &times; odds</p><p>The return includes your stake. Any tax comes out of it.</p></article>
+  <article class="card reveal"><h3>Implied chance</h3><p class="od-eq">1 &divide; odds</p><p>What the price suggests. It includes the bookmaker&#39;s margin, so it is not a true forecast.</p></article>
+  <article class="card reveal"><h3>Multiple bets</h3><p class="od-eq">odds &times; odds</p><p>Every pick must win. More picks means a bigger price and a smaller chance.</p></article>
 </div></div></section>
+<section><div class="wrap"><header class="head reveal"><p class="kicker">Try it</p><h2>Build a multiple</h2><p class="lead">Tick and untick picks to see how the price grows as the chance shrinks.</p></header><div class="od-multi reveal"><div><label class="od-leg"><input type="checkbox" data-odds="2.00" checked><span>Harbour City to win</span><b>2.00</b></label><label class="od-leg"><input type="checkbox" data-odds="1.50" checked><span>Northgate v Lakeside United: draw</span><b>1.50</b></label><label class="od-leg"><input type="checkbox" data-odds="1.80" checked><span>Over 2.5 goals in the late match</span><b>1.80</b></label></div><div class="od-total" aria-live="polite"><small>Combined odds</small><b id="od-odds">5.40</b><p id="od-text">All 3 picks must win. Implied chance 18.5%.</p></div></div></div></section>
 </main>
 <footer>
   <div class="wrap foot">
@@ -39,6 +40,7 @@
   </div>
   <div class="wrap legal"><span class="age">18+</span><p>SorrelBet is in development. It holds no gambling licence, accepts no bets and takes no money. Payment and platform names and logos belong to their owners and do not imply endorsement. Everything interactive on this site is a demonstration. Gambling is for adults and can be addictive.</p></div>
 </footer>
-<script src="assets/js/site.js"></script>
+<script src="assets/js/site.js?v=15"></script>
+<script src="assets/js/odds.js?v=15"></script>
 </body>
 </html>
