@@ -153,13 +153,13 @@ footer{background:#08101d;padding:60px 0 36px;color:var(--muted);font-size:15px}
 .orbit .hub{position:absolute;left:35cqw;top:35cqw;width:30cqw;height:30cqw;animation:float 5s ease-in-out infinite}
 .orbit .r{position:absolute;inset:0;animation:spin 36s linear infinite}
 .orbit .r::before{content:'';position:absolute;inset:var(--in);border:2px dashed var(--line);border-radius:50%}
-.r1{--in:22cqw;--rad:28cqw;--n:3}.r2{--in:7.5cqw;--rad:42.5cqw;--n:5}
+.r1{--in:22cqw;--rad:28cqw;--n:3}.r2{--in:7.5cqw;--rad:42.5cqw;--n:6}
 .orbit .r2{animation-duration:54s;animation-direction:reverse}
 .orbit span{position:absolute;left:50cqw;top:50cqw;width:0;height:0;transform:rotate(calc(var(--i)*360deg/var(--n))) translateY(calc(-1*var(--rad))) rotate(calc(var(--i)*-360deg/var(--n)))}
 .orbit span img{position:absolute;width:14cqw;height:14cqw;max-width:none;left:-7cqw;top:-7cqw;animation:spin 36s linear infinite reverse}
 .orbit .r2 span img{animation-duration:54s;animation-direction:normal}
-.pays{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
-.pays li{background:var(--panel);border-radius:18px;padding:22px 14px;text-align:center;color:var(--muted);font-size:14px;border:2px solid transparent}
+.pays{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin-top:48px}
+.pays li{flex:0 1 calc(20% - 13px);min-width:150px;background:var(--panel);border-radius:18px;padding:22px 14px;text-align:center;color:var(--muted);font-size:14px;border:2px solid transparent}
 .pays li:hover{border-color:var(--gold)}
 .pays img{display:block;margin:0 auto 12px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
 .pays li:hover img{transform:scale(1.15) rotate(-6deg)}
@@ -184,7 +184,7 @@ footer{background:#08101d;padding:60px 0 36px;color:var(--muted);font-size:15px}
 .get.mine .yours{display:block}
 @media(max-width:920px){
  .split,.road,.foot{grid-template-columns:1fr}
- .steps{grid-template-columns:1fr}.devices{grid-template-columns:repeat(3,1fr)}.pays,.gets{grid-template-columns:repeat(2,1fr)}.yours{position:static;margin-bottom:10px}.get.mine .yours{display:inline-block}
+ .steps{grid-template-columns:1fr}.devices{grid-template-columns:repeat(3,1fr)}.gets{grid-template-columns:repeat(2,1fr)}.pays li{flex-basis:calc(50% - 8px);min-width:0}.yours{position:static;margin-bottom:10px}.get.mine .yours{display:inline-block}
  .menu{display:block}
  nav{position:absolute;top:100%;left:0;right:0;background:var(--night);flex-direction:column;gap:14px;padding:20px;border-bottom:1px solid var(--line);display:none}
  nav.open{display:flex}
