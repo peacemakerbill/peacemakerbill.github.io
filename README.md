@@ -9,14 +9,14 @@ The public websites for two projects, served straight from this repository by Gi
 
 | Site | Address | What it is |
 |---|---|---|
-| **Brightforth** | [peacemakerbill.github.io/brightforth](https://peacemakerbill.github.io/brightforth/) | A funding platform for projects that need capital and debts that need clearing. In development |
+| **BrightSist** | [peacemakerbill.github.io/brightsist](https://peacemakerbill.github.io/brightsist/) | A funding platform for projects that need capital and debts that need clearing. In development |
 | **Premisave** | [peacemakerbill.github.io/premisave](https://peacemakerbill.github.io/premisave/) | Wallet and payment services for businesses |
 
 ## <img src="docs/readme/icon-bolt.svg" width="22" height="22" alt="">&nbsp;Contents
 
 - [A look at the sites](#a-look-at-the-sites)
 - [How the repository is laid out](#how-the-repository-is-laid-out)
-- [Brightforth](#brightforth)
+- [BrightSist](#brightsist)
 - [Premisave](#premisave)
 - [Preview on your computer](#preview-on-your-computer)
 - [Publishing a change](#publishing-a-change)
@@ -28,10 +28,10 @@ The public websites for two projects, served straight from this repository by Gi
 
 ## <img src="docs/readme/icon-image.svg" width="22" height="22" alt="">&nbsp;A look at the sites
 
-<img src="docs/readme/brightforth-home.jpg" width="100%" alt="Brightforth home page">
+<img src="docs/readme/brightsist-home.jpg" width="100%" alt="BrightSist home page">
 
 <p>
-  <img src="docs/readme/brightforth-download.jpg" width="49%" alt="Brightforth download page">
+  <img src="docs/readme/brightsist-download.jpg" width="49%" alt="BrightSist download page">
   <img src="docs/readme/premisave-home.jpg" width="49%" alt="Premisave home page">
 </p>
 
@@ -44,7 +44,7 @@ The public websites for two projects, served straight from this repository by Gi
 ```text
 peacemakerbill.github.io/
   premisave/          Premisave home, privacy policy, terms of service
-  brightforth/        Brightforth website, with its own README
+  brightsist/        BrightSist website, with its own README
   docs/readme/        pictures used by this page
 ```
 
@@ -52,21 +52,21 @@ Each site lives in its own folder. The address https://peacemakerbill.github.io/
 
 <img src="docs/readme/divider.svg" width="100%" alt="">
 
-## <img src="docs/readme/icon-download.svg" width="22" height="22" alt="">&nbsp;Brightforth
+## <img src="docs/readme/icon-download.svg" width="22" height="22" alt="">&nbsp;BrightSist
 
 ![Status: in development](https://img.shields.io/badge/Status-in%20development-F5B942?labelColor=101014) ![Cookies: none](https://img.shields.io/badge/Cookies-none-1F7A4D?labelColor=101014) ![Trackers: none](https://img.shields.io/badge/Trackers-none-1F7A4D?labelColor=101014)
 
-Brightforth is for someone who has a project and no capital, or a debt they cannot clear. Members verify who they are and publish a campaign, supporters contribute, and the money is held and then released one stage at a time against proof.
+BrightSist is for someone who has a project and no capital, or a debt they cannot clear. Members verify who they are and publish a campaign, supporters contribute, and the money is held and then released one stage at a time against proof.
 
 | Page | Shows |
 |---|---|
-| [Home](https://peacemakerbill.github.io/brightforth/) | The idea, how it works in five steps, an escrow demonstration, features and safety rules |
-| [Downloads](https://peacemakerbill.github.io/brightforth/download.html) | Android, iPhone and iPad, Windows, macOS, Linux and web |
-| [Help](https://peacemakerbill.github.io/brightforth/help.html) | Common questions about money, safety and privacy |
+| [Home](https://peacemakerbill.github.io/brightsist/) | The idea, how it works in five steps, an escrow demonstration, features and safety rules |
+| [Downloads](https://peacemakerbill.github.io/brightsist/download.html) | Android, iPhone and iPad, Windows, macOS, Linux and web |
+| [Help](https://peacemakerbill.github.io/brightsist/help.html) | Common questions about money, safety and privacy |
 
-**Adding a download link.** Open `brightforth/assets/js/downloads.js`, paste an `https://` address between the quotes and push. The button turns on by itself; until then it says "Coming soon". Attach large app files to a GitHub release or use the store link, not this repository.
+**Adding a download link.** Open `brightsist/assets/js/downloads.js`, paste an `https://` address between the quotes and push. The button turns on by itself; until then it says "Coming soon". Attach large app files to a GitHub release or use the store link, not this repository.
 
-More detail is in [the Brightforth README](brightforth/README.md).
+More detail is in [the BrightSist README](brightsist/README.md).
 
 <img src="docs/readme/divider.svg" width="100%" alt="">
 
@@ -94,7 +94,7 @@ cd peacemakerbill.github.io
 python3 -m http.server 8000
 ```
 
-Then open http://localhost:8000/brightforth/ or http://localhost:8000/premisave/. Stop the server with Ctrl+C.
+Then open http://localhost:8000/brightsist/ or http://localhost:8000/premisave/. Stop the server with Ctrl+C.
 
 ## <img src="docs/readme/icon-send.svg" width="22" height="22" alt="">&nbsp;Publishing a change
 

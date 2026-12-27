@@ -33,7 +33,7 @@
   let on = 0;
   const results = () => {
     const words = box.value.toLowerCase().split(/\s+/).filter(Boolean);
-    const scored = (window.BRIGHTFORTH_INDEX || []).map((x) => {
+    const scored = (window.BRIGHTSIST_INDEX || []).map((x) => {
       const title = x.t.toLowerCase(), all = (x.t + ' ' + x.d + ' ' + x.p).toLowerCase();
       return { x, n: words.every((w) => all.includes(w)) ? words.reduce((a, w) => a + (title.includes(w) ? 3 : 1), 0) : 0 };
     }).filter((s) => !words.length || s.n).sort((a, b) => b.n - a.n).slice(0, 8);
@@ -320,7 +320,7 @@
   });
 
   // Downloads
-  const links = window.BRIGHTFORTH_DOWNLOADS;
+  const links = window.BRIGHTSIST_DOWNLOADS;
   if (links && $('.plats')) {
     $$('[data-get]').forEach((el) => {
       const [os, kind] = el.dataset.get.split('.');

@@ -1,17 +1,17 @@
-<img src="assets/readme/banner.svg" width="100%" alt="Brightforth website">
+<img src="assets/readme/banner.svg" width="100%" alt="BrightSist website">
 
-# Brightforth website
+# BrightSist website
 
 ![Static HTML](https://img.shields.io/badge/Static-HTML-FF5A36?labelColor=101014) ![No build step](https://img.shields.io/badge/Build%20step-none-1F7A4D?labelColor=101014) ![No trackers](https://img.shields.io/badge/Trackers-none-1F7A4D?labelColor=101014) ![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted-GitHub%20Pages-2563EB?labelColor=101014)
 
-Live at **https://peacemakerbill.github.io/brightforth/**
+Live at **https://peacemakerbill.github.io/brightsist/**
 
 ## <img src="assets/readme/download.svg" width="22" height="22" alt="">&nbsp;Add a download link
 
 Open `assets/js/downloads.js`, paste the address between the quotes and push. The button turns on by itself. Addresses must start with `https://`.
 
 ```js
-android: { play: "", apk: "https://github.com/OWNER/REPO/releases/download/v1.0.0/brightforth.apk" },
+android: { play: "", apk: "https://github.com/OWNER/REPO/releases/download/v1.0.0/brightsist.apk" },
 ```
 
 Large app files do not belong in this repository. Attach them to a GitHub release, or use the store's link.
