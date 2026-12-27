@@ -129,14 +129,6 @@ figcaption{font-size:22px;font-weight:700;margin-top:8px}
 .done li::before{background:var(--gold)}
 .next li::before{background:transparent;border:3px solid var(--blue)}
 .scroll{overflow-x:auto}
-.arch{width:100%;min-width:640px}
-.arch rect{fill:var(--panel);stroke:var(--line);stroke-width:2}
-.arch rect.app{fill:var(--gold);stroke:none}
-.arch text{fill:var(--text);font:700 21px Saira,sans-serif;text-anchor:middle}
-.arch rect.app+text{fill:var(--night)}
-.arch .wire{fill:none;stroke:var(--blue);stroke-width:3;stroke-dasharray:6 10;animation:dash 1.4s linear infinite}
-.arch .slow{animation-duration:3s}
-.arch .db{fill:var(--panel);stroke:var(--gold);stroke-width:2}
 .state{float:right;font-size:12px;font-weight:600;border-radius:999px;padding:2px 12px;border:1px solid var(--blue);color:#8fc0ff}
 .state.working{background:var(--gold);color:var(--night);border-color:var(--gold)}
 .prose .signs{margin-bottom:20px}
@@ -194,3 +186,10 @@ footer{background:#08101d;padding:60px 0 36px;color:var(--muted);font-size:15px}
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
  .js .reveal{opacity:1;transform:none}.js .reveal .draw,.js .pitch .draw{stroke-dashoffset:0}
 }
+.vaultwrap{max-width:900px;margin:0 auto}.vault{width:100%;height:auto;display:block}
+.vault .ring{fill:none;transform-origin:410px 230px;animation:spin linear infinite}.vault .rev{animation-direction:reverse}
+.vault .gold{stroke:var(--gold)}.vault .blue{stroke:var(--blue)}.vault .line{stroke:var(--line)}.vault .coral{stroke:#E5484D}
+.vault .mark{fill:none;stroke:var(--blue);stroke-width:2;animation:blink 6s ease-in-out infinite}
+.vault .core{fill:var(--panel);stroke:var(--gold);stroke-width:4}.vault .lock{fill:none;stroke:var(--text);stroke-width:4;stroke-linejoin:round}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{0%,100%{opacity:.15}50%{opacity:.9}}
+@media (prefers-reduced-motion:reduce){.vault .ring,.vault .mark{animation:none}}
