@@ -186,10 +186,11 @@ footer{background:#08101d;padding:60px 0 36px;color:var(--muted);font-size:15px}
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
  .js .reveal{opacity:1;transform:none}.js .reveal .draw,.js .pitch .draw{stroke-dashoffset:0}
 }
-.vaultwrap{max-width:900px;margin:0 auto}.vault{width:100%;height:auto;display:block}
-.vault .ring{fill:none;transform-origin:410px 230px;animation:spin linear infinite}.vault .rev{animation-direction:reverse}
-.vault .gold{stroke:var(--gold)}.vault .blue{stroke:var(--blue)}.vault .line{stroke:var(--line)}.vault .coral{stroke:#E5484D}
-.vault .mark{fill:none;stroke:var(--blue);stroke-width:2;animation:blink 6s ease-in-out infinite}
-.vault .core{fill:var(--panel);stroke:var(--gold);stroke-width:4}.vault .lock{fill:none;stroke:var(--text);stroke-width:4;stroke-linejoin:round}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{0%,100%{opacity:.15}50%{opacity:.9}}
-@media (prefers-reduced-motion:reduce){.vault .ring,.vault .mark{animation:none}}
+.pitchwrap{max-width:900px;margin:0 auto}.pitch{width:100%;height:auto;display:block}
+.pitch .turf{fill:var(--panel)}.pitch .chalk{fill:none;stroke:var(--line);stroke-width:3}
+.pitch .pass{fill:none;stroke:var(--blue);stroke-width:3;stroke-dasharray:4 12;animation:dash 1.4s linear infinite}
+.pitch .ball circle{fill:#fff}.pitch .ball path{fill:var(--night)}
+.pitch .price rect{fill:var(--panel);stroke:var(--line);stroke-width:2}.pitch .l{fill:var(--text);font:600 20px Saira,sans-serif}
+.pitch .o{fill:var(--gold);font:700 26px Saira,sans-serif;text-anchor:end}
+.card .big{font:700 1.35rem Saira,sans-serif;color:var(--gold);margin:.4rem 0}
+@media (prefers-reduced-motion:reduce){.pitch .ball{display:none}.pitch .pass{animation:none}}

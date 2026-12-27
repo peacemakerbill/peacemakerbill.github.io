@@ -5,7 +5,7 @@ The public site for SorrelBet, served by GitHub Pages at https://peacemakerbill.
 | File | What it holds |
 |---|---|
 | `index.html` | Overview, demonstration phone, styles, fairness check and progress |
-| `technology.html` | How accounts, money and limits are protected |
+| `odds.html` | Decimal odds with worked examples |
 | `responsible.html` | Age rules, limits and privacy |
 | `assets/` | Styles, script, logo, fonts, payment and platform badges |
 | `assets/downloads.json` | Published app builds, written by `release.sh` in the SorrelBet repository |
