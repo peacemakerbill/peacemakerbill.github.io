@@ -2,14 +2,15 @@
 
 # <img src="docs/readme/icon-globe.svg" width="28" height="28" alt="">&nbsp;peacemakerbill.github.io
 
-![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted-GitHub%20Pages-2563EB?labelColor=101014) ![HTML, CSS and JavaScript](https://img.shields.io/badge/HTML%2C%20CSS%2C%20JavaScript-no%20framework-FF5A36?labelColor=101014) ![No build step](https://img.shields.io/badge/Build%20step-none-1F7A4D?labelColor=101014) ![Sites: 2](https://img.shields.io/badge/Sites-2-4B4B57?labelColor=101014)
+![Hosted on GitHub Pages](https://img.shields.io/badge/Hosted-GitHub%20Pages-2563EB?labelColor=101014) ![HTML, CSS and JavaScript](https://img.shields.io/badge/HTML%2C%20CSS%2C%20JavaScript-no%20framework-FF5A36?labelColor=101014) ![No build step](https://img.shields.io/badge/Build%20step-none-1F7A4D?labelColor=101014) ![Sites: 3](https://img.shields.io/badge/Sites-3-4B4B57?labelColor=101014)
 ![Last commit](https://img.shields.io/github/last-commit/peacemakerbill/peacemakerbill.github.io?labelColor=101014)
 
-The public websites for two projects, served straight from this repository by GitHub Pages. There is nothing to compile: what you see in a folder is what visitors get.
+The public websites for three projects, served straight from this repository by GitHub Pages. There is nothing to compile: what you see in a folder is what visitors get.
 
 | Site | Address | What it is |
 |---|---|---|
 | **BrightSist** | [peacemakerbill.github.io/brightsist](https://peacemakerbill.github.io/brightsist/) | A funding platform for projects that need capital and debts that need clearing. In development |
+| **SorrelBet** | [peacemakerbill.github.io/sorrelbet](https://peacemakerbill.github.io/sorrelbet/) | A sports betting platform. In development, not open for betting |
 | **Premisave** | [peacemakerbill.github.io/premisave](https://peacemakerbill.github.io/premisave/) | Wallet and payment services for businesses |
 
 ## <img src="docs/readme/icon-bolt.svg" width="22" height="22" alt="">&nbsp;Contents
@@ -45,6 +46,7 @@ The public websites for two projects, served straight from this repository by Gi
 peacemakerbill.github.io/
   premisave/          Premisave home, privacy policy, terms of service
   brightsist/        BrightSist website, with its own README
+  sorrelbet/         SorrelBet website, with its own README
   docs/readme/        pictures used by this page
 ```
 
@@ -67,6 +69,22 @@ BrightSist is for someone who has a project and no capital, or a debt they canno
 **Adding a download link.** Open `brightsist/assets/js/downloads.js`, paste an `https://` address between the quotes and push. The button turns on by itself; until then it says "Coming soon". Attach large app files to a GitHub release or use the store link, not this repository.
 
 More detail is in [the BrightSist README](brightsist/README.md).
+
+<img src="docs/readme/divider.svg" width="100%" alt="">
+
+## <img src="docs/readme/icon-bolt.svg" width="22" height="22" alt="">&nbsp;SorrelBet
+
+![Status: in development](https://img.shields.io/badge/Status-in%20development-F5B942?labelColor=101014) ![Cookies: none](https://img.shields.io/badge/Cookies-none-2563EB?labelColor=101014) ![Adults: 18 and over](https://img.shields.io/badge/Adults-18%2B-E5484D?labelColor=101014)
+
+<img src="docs/readme/sorrelbet-home.jpg" width="100%" alt="SorrelBet home page">
+
+| Page | Shows |
+|---|---|
+| [Overview](https://peacemakerbill.github.io/sorrelbet/) | The idea, a demonstration phone with seven styles, a fairness check and progress |
+| [Technology](https://peacemakerbill.github.io/sorrelbet/technology.html) | The services behind the app |
+| [Responsible play](https://peacemakerbill.github.io/sorrelbet/responsible.html) | Age rules, limits and privacy |
+
+More detail is in [the SorrelBet README](sorrelbet/README.md).
 
 <img src="docs/readme/divider.svg" width="100%" alt="">
 

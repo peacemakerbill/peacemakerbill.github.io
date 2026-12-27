@@ -1,0 +1,14 @@
+# SorrelBet website
+
+The public site for SorrelBet, served by GitHub Pages at https://peacemakerbill.github.io/sorrelbet/.
+
+| File | What it holds |
+|---|---|
+| `index.html` | Overview, demonstration phone, styles, fairness check and progress |
+| `technology.html` | Services and architecture |
+| `responsible.html` | Age rules, limits and privacy |
+| `assets/` | Styles, script, logo and fonts |
+
+Plain HTML, CSS and JavaScript with no build step and no outside requests. Preview from the repository folder with `python3 -m http.server 8000`, then open http://localhost:8000/sorrelbet/.
+
+SorrelBet is in development and takes no bets. Keep that statement in the footer until the platform is licensed.

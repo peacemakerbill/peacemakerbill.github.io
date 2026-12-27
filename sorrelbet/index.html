@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SorrelBet: your match, your odds, your call</title>
+<meta name="description" content="A sports betting platform in development in Nairobi, built around clear prices, traceable money and limits that hold.">
+<meta name="theme-color" content="#0F1B2D">
+<meta property="og:title" content="SorrelBet: your match, your odds, your call">
+<meta property="og:description" content="A sports betting platform in development in Nairobi, built around clear prices, traceable money and limits that hold.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://peacemakerbill.github.io/sorrelbet/assets/img/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <a href="index.html" class="brand"><img src="assets/img/logo.svg" alt="SorrelBet" width="170" height="40"></a>
+  <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+  <nav id="nav"><a href="index.html" aria-current="page">Overview</a><a href="technology.html">Technology</a><a href="responsible.html">Responsible play</a><a class="cta" href="index.html#waitlist">Follow progress</a></nav>
+</header>
+<main id="main">
+<section class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="wrap split">
+    <div>
+      <img class="intro" src="assets/img/logo-intro.svg" alt="" width="380" height="92">
+      <p class="pill"><span class="live"></span> In development. Not yet open for betting.</p>
+      <h1><span>Your match.</span><span>Your odds.</span><span class="gold">Your call.</span></h1>
+      <p class="lead">A sports betting platform built around clear prices, money you can trace and limits that hold.</p>
+      <p class="actions"><a class="btn" href="#how">See how it works</a><a class="btn ghost" href="#fair">Check the fairness maths</a></p>
+    </div>
+    <div class="phone" aria-label="Demonstration of the app, not a real betting screen">
+  <div class="notch"></div>
+  <div class="screen">
+    <div class="app-top"><img src="assets/img/mark.svg" alt="" width="30" height="30"><span class="demo">Demo</span></div>
+    <div class="balance"><small>Practice balance</small><strong>KES <span class="count" data-to="2500">2500</span></strong></div>
+    <div class="match"><small>19:30</small><b>Harbour City v Red Valley</b><div class="odds"><button data-odds="185" data-pick="Harbour City">1.85</button><button data-odds="340" data-pick="Draw">3.40</button><button data-odds="420" data-pick="Red Valley">4.20</button></div></div><div class="match"><small>21:00</small><b>Northgate v Lakeside United</b><div class="odds"><button data-odds="260" data-pick="Northgate">2.60</button><button data-odds="310" data-pick="Draw">3.10</button><button data-odds="265" data-pick="Lakeside United">2.65</button></div></div>
+    <div class="slip"><div><small class="pick">Tap a price</small><strong class="price"></strong></div>
+      <label>Stake <input class="stake" type="number" value="100" min="1" max="100000" inputmode="numeric"></label>
+      <p>Would return <b class="returns">KES 0.00</b></p></div>
+  </div>
+</div>
+  </div>
+</section>
+<div class="ticker" aria-hidden="true"><div><span>Web</span><span>Android</span><span>iOS</span><span>Windows</span><span>macOS</span><span>Linux</span><span>M-PESA</span><span>PayPal</span><span>Stripe</span><span>Flutterwave</span><span>Daily limits</span><span>Self-exclusion</span><span>Seven styles</span><span>25 fonts</span><span>Web</span><span>Android</span><span>iOS</span><span>Windows</span><span>macOS</span><span>Linux</span><span>M-PESA</span><span>PayPal</span><span>Stripe</span><span>Flutterwave</span><span>Daily limits</span><span>Self-exclusion</span><span>Seven styles</span><span>25 fonts</span></div></div>
+<section id="how"><div class="wrap"><header class="head reveal"><p class="kicker">The climb</p><h2>From sign-up to payout in five steps</h2></header>
+  <ol class="steps"><li class="reveal"><b>1</b><h3>Join</h3><p>Sign up by email, or with Google, GitHub or Facebook. The profile has to be complete before money or bets.</p></li><li class="reveal"><b>2</b><h3>Fund</h3><p>Deposit through the gateway that suits you. Each payment is checked against your daily limit.</p></li><li class="reveal"><b>3</b><h3>Pick</h3><p>Choose a price. The slip shows what it would return before you confirm.</p></li><li class="reveal"><b>4</b><h3>Settle</h3><p>Stakes and winnings move through a ledger in which one reference can only move money once.</p></li><li class="reveal"><b>5</b><h3>Withdraw</h3><p>After identity checks, the finance team reviews the request and pays it out.</p></li></ol><svg class="pitch reveal" viewBox="0 0 800 420" role="img" aria-label="A ball travelling across a football pitch into the net">
+  <rect x="4" y="4" width="792" height="412" rx="18"/>
+  <path class="draw" d="M400 4v412M4 110h120v200H4M796 110H676v200h120M4 165h48v90H4M796 165h-48v90h48"/>
+  <circle class="draw" cx="400" cy="210" r="70"/>
+  <path id="flight" class="flight" d="M90 330C200 130 300 120 400 230S600 330 770 200"/>
+  <circle class="ball" r="13"><animateMotion dur="4s" repeatCount="indefinite" keyTimes="0;0.85;1" keyPoints="0;1;1" calcMode="linear"><mpath href="#flight"/></animateMotion></circle>
+</svg></div></section>
+<section class="alt" id="styles"><div class="wrap split">
+  <div><header class="head reveal"><p class="kicker">Make it yours</p><h2>Seven styles, one app</h2><p class="lead">Pick a style and watch the demo phone change. The app also has light and dark modes, 25 fonts, text size, corner shapes, high contrast and reduced motion.</p></header>
+    <div class="swatches reveal"><button class="swatch on" data-accent="#F2B134" data-on="#0F1B2D" data-second="#2F7DD1" data-night="#0F1B2D" data-panel="#17263D" aria-pressed="true"><i style="background:#F2B134"></i>Climb</button><button class="swatch" data-accent="#D7E84A" data-on="#14181F" data-second="#4C8DFF" data-night="#14181F" data-panel="#1F252F" aria-pressed="false"><i style="background:#D7E84A"></i>Terrace</button><button class="swatch" data-accent="#34D1F4" data-on="#04152E" data-second="#5B7CFA" data-night="#07173A" data-panel="#102553" aria-pressed="false"><i style="background:#34D1F4"></i>Floodlight</button><button class="swatch" data-accent="#8FB8FF" data-on="#0B1A36" data-second="#0E8FB5" data-night="#0D1424" data-panel="#18213A" aria-pressed="false"><i style="background:#8FB8FF"></i>Vault</button><button class="swatch" data-accent="#7FB2D9" data-on="#0E1A24" data-second="#5E86A8" data-night="#161B20" data-panel="#222A31" aria-pressed="false"><i style="background:#7FB2D9"></i>Boardroom</button><button class="swatch" data-accent="#FF8A8E" data-on="#2A0F24" data-second="#A678F0" data-night="#1C1024" data-panel="#2A1A36" aria-pressed="false"><i style="background:#FF8A8E"></i>Dusk</button><button class="swatch" data-accent="#FF4F8B" data-on="#16030B" data-second="#2FE0D0" data-night="#000000" data-panel="#141418" aria-pressed="false"><i style="background:#FF4F8B"></i>Nightwave</button></div>
+    <h3 class="reveal">Odds your way</h3>
+    <div class="formats reveal"><button class="on" data-format="decimal">Decimal</button><button data-format="fractional">Fractional</button><button data-format="american">American</button></div>
+    <p class="note reveal">The changes show on the phone at the top of the page. <a href="#main">Go and look</a>.</p>
+  </div>
+  <div class="mini reveal" aria-hidden="true"><div class="ring"></div><img src="assets/img/mark.svg" alt="" width="190" height="190">
+    <span class="chip c1">1.85</span><span class="chip c2">3.40</span><span class="chip c3">4.20</span></div>
+</div></section>
+<section><div class="wrap"><header class="head reveal"><p class="kicker">Built to be careful</p><h2>Limits and checks come first</h2><p class="lead">These rules live in the services, so hiding a button is not what enforces them.</p></header>
+  <div class="grid">
+    <article class="card reveal"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="10" width="38" height="28" rx="4"/><circle cx="17" cy="22" r="5"/><path class="draw" d="M10 32c2-6 12-6 14 0M29 19h9M29 26h9"/></svg><h3>Complete profile first</h3><p>Deposits and bets are refused until age, phone and identity details are in.</p></article>
+    <article class="card reveal"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z"/><path class="draw" d="M16 23l6 6 11-12"/></svg><h3>Verified before payout</h3><p>Withdrawals need an identity check approved by staff.</p></article>
+    <article class="card reveal"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="27" r="16"/><path class="draw" d="M24 27V17M18 5h12M36 13l3-3"/></svg><h3>Take a break</h3><p>Self-exclusion can be made longer, never shorter.</p></article>
+    <article class="card reveal"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 6v36M12 42h24M8 14h32"/><path class="draw" d="M8 14L3 28h10zM40 14l-5 14h10z"/></svg><h3>Daily deposit limit</h3><p>A player can lower the limit at any moment.</p></article>
+    <article class="card reveal"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="36" height="28" rx="5"/><path class="draw" d="M6 20h36M30 30h6M12 12l22-6v6"/></svg><h3>Traceable money</h3><p>Every movement carries a reference, so a retry never charges twice.</p></article>
+    <article class="card reveal"><svg class="ico" viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="16" r="7"/><path d="M5 40c2-17 24-17 26 0"/><path class="draw" d="M30 24l5 5 9-10"/></svg><h3>Four kinds of account</h3><p>Player, administrator, finance and operations each see only their own tools.</p></article>
+  </div></div></section>
+<section class="alt" id="fair"><div class="wrap split">
+  <div><header class="head reveal"><p class="kicker">Provably fair</p><h2>Check a round yourself</h2><p class="lead">The planned Kite game publishes a fingerprint of its secret seed before a round, and reveals the seed afterwards. Anyone can redo the sum. Change a value and see. It runs in your browser with nothing at stake.</p></header>
+    <p class="note reveal">The formula includes a 3% house edge.</p></div>
+  <form class="fair reveal" onsubmit="return false">
+    <label>Server seed (secret until the round ends)<input id="server" value="quiet-river-48213"></label>
+    <label>Client seed<input id="client" value="amina"></label>
+    <label>Round number<input id="nonce" type="number" value="1" min="0"></label>
+    <output id="result" aria-live="polite">1.00x</output>
+    <small>Fingerprint published first</small><code id="commit"></code>
+  </form>
+</div></section>
+<section><div class="wrap"><header class="head reveal"><p class="kicker">Everywhere</p><h2>One Flutter app, six targets</h2></header><div class="devices"><figure class="reveal"><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="6" y="14" width="108" height="72" rx="8"/><path d="M6 30h108"/><circle cx="16" cy="22" r="2"/><circle cx="25" cy="22" r="2"/><path class="rise" d="M50 62q10-2 18-18"/><circle class="dot" cx="72" cy="39" r="5"/></svg><figcaption>Web</figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="38" y="6" width="44" height="88" rx="9"/><path d="M52 14h16"/><path class="rise" d="M50 62q10-2 18-18"/><circle class="dot" cx="72" cy="39" r="5"/></svg><figcaption>Android</figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="38" y="6" width="44" height="88" rx="13"/><rect x="50" y="12" width="20" height="6" rx="3"/><path class="rise" d="M50 62q10-2 18-18"/><circle class="dot" cx="72" cy="39" r="5"/></svg><figcaption>iOS</figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="10" y="14" width="100" height="62" rx="5"/><path d="M45 92h30M60 76v16"/><path class="rise" d="M50 62q10-2 18-18"/><circle class="dot" cx="72" cy="39" r="5"/></svg><figcaption>Windows</figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="22" y="18" width="76" height="52" rx="6"/><path d="M8 80h104l-8 8H16z"/><path class="rise" d="M50 62q10-2 18-18"/><circle class="dot" cx="72" cy="39" r="5"/></svg><figcaption>macOS</figcaption></figure><figure class="reveal"><svg viewBox="0 0 120 100" aria-hidden="true"><rect x="10" y="14" width="100" height="72" rx="8"/><path d="M26 38l12 12-12 12M48 64h22"/><path class="rise" d="M50 62q10-2 18-18"/><circle class="dot" cx="72" cy="39" r="5"/></svg><figcaption>Linux</figcaption></figure></div></div></section>
+<section class="alt" id="waitlist"><div class="wrap"><header class="head reveal"><p class="kicker">Where it stands</p><h2>Built, and still to come</h2></header>
+  <div class="road">
+    <div class="card reveal done"><h3>Built</h3><ul><li>Accounts, social sign-in and four roles</li><li>Wallet ledger and four payment integrations, configured with your own sandbox or live keys</li><li>Match betting with demonstration or third-party odds</li><li>Deposit limits and self-exclusion</li><li>Appearance settings and the animated brand</li></ul></div>
+    <div class="card reveal next"><h3>To come</h3><ul><li>The Kite game and casino titles from licensed suppliers</li><li>Text message and email notifications</li><li>Support assistant and signs of harmful play</li><li>Independent security test and game certification</li><li>Gambling licence before any real money</li></ul></div>
+  </div>
+  <p class="actions center reveal"><a class="btn" href="mailto:thepeacemakerske@gmail.com?subject=SorrelBet%20updates">Ask to be told when it opens</a></p>
+</div></section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div><img src="assets/img/logo.svg" alt="SorrelBet" width="150" height="36"><p>A sports betting platform being built in Nairobi.</p></div>
+    <div><h4>Pages</h4><a href="index.html">Overview</a><a href="technology.html">Technology</a><a href="responsible.html">Responsible play</a></div>
+    <div><h4>Contact</h4><a href="mailto:thepeacemakerske@gmail.com">thepeacemakerske@gmail.com</a><a href="https://github.com/peacemakerbill">GitHub profile</a></div>
+  </div>
+  <div class="wrap legal"><span class="age">18+</span><p>SorrelBet is in development. It holds no gambling licence, accepts no bets and takes no money. Everything interactive on this site is a demonstration. Gambling is for adults and can be addictive.</p></div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
